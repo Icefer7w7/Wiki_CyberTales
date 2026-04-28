@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Tales Wiki</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<!--  VISOR (AHORA BIEN UBICADO) -->
+<div id="visor" class="visor" onclick="cerrarVisor()">
+    <img id="visor-img">
+</div>
+
+<header>
+    <h1>Cyber Tales Wiki</h1>
+    <p>La historia de la humanidad contra la IA</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#personajes">Personajes</a></li>
+        <li><a href="#mundo">Mundo</a></li>
+        <li><a href="#gameplay">Gameplay</a></li>
+        <li><a href="#assets">Personajes</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+
+<section id="historia">
+    <h2>Historia</h2>
+    <p>
+        En el año 2050, una inteligencia artificial tomó el control del mundo con el objetivo de crear un "bien común". 
+        Esto llevó a la humanidad a una guerra conocida como <strong>La Gran Guerra contra la IA</strong>.
+    </p>
+    <p>
+        Tres guerreros legendarios: <strong>Ice-Fer, Goat-Da y Knight-Fall</strong>, lideraron la resistencia humana.
+        Tras años de guerra, la humanidad fue derrotada y sometida.
+    </p>
+    <p>
+        Siglos después, un joven encuentra un libro antiguo que revela la verdad oculta y decide emprender un viaje para cambiar el destino del mundo.
+    </p>
+</section>
+
+<section id="personajes">
+    <h2>Guerreros legendarios</h2>
+
+
+
+    <div class="card">
+        <h3>Ice-Fer</h3>
+        <p>Guerrero legendario con habilidades relacionadas al hielo.</p>
+    </div>
+
+    <div class="card">
+        <h3>Goat-Da</h3>
+        <p>Combatiente con fuerza y resistencia extraordinaria.</p>
+    </div>
+
+    <div class="card">
+        <h3>Knight-Fall</h3>
+        <p>Maestro de combate con espada, símbolo de la última esperanza.</p>
+    </div>
+
+</section>
+
+<section id="mundo">
+    <h2>Mundo</h2>
+    <p>
+        El mundo está dividido entre los <strong>Lugares del Olvido</strong> dominados por la IA 
+        y los asentamientos humanos conocidos como <strong>La Resistencia</strong>.
+    </p>
+    <p>
+        Las <strong>Marcas Iónicas</strong> representan la corrupción de la IA en el entorno.
+    </p>
+</section>
+
+<section id="gameplay">
+    <h2>Gameplay</h2>
+    <p>
+        Cyber Tales es un juego de aventura y exploración en mundo abierto.
+    </p>
+    <ul>
+        <li>Combate contra robots</li>
+        <li>Exploración</li>
+        <li>Descubrimiento de historia</li>
+        <li>Decisiones que afectan el final</li>
+    </ul>
+
+    <button onclick="mensaje()">Ver mensaje del sistema</button>
+</section>
+
+<!--  SECCIÓN ASSETS -->
+<section id="assets">
+    <h2>Personajes</h2>
+
+    <div class="assets-grid">
+
+        <div class="asset-item">
+            <div class="asset-box">
+                <img src="imagenes/personaje1.png" class="asset-img" onclick="ampliar(this)">
+            </div>
+            <p class="asset-desc">
+                joven que decide iniciar una aventura tras encontrar algo del pasado que lo deja muy intrigado
+            </p>
+        </div>
+
+        <div class="asset-item">
+            <div class="asset-box">
+                <img src="imagenes/boss.png" class="asset-img" onclick="ampliar(this)">
+            </div>
+            <p class="asset-desc">
+                Robot tipo rampa que ayuda a otras máquinas y puede usar sus rampas como escudo o ataque.
+            </p>
+        </div>
+
+        <div class="asset-item">
+            <div class="asset-box">
+                <img src="imagenes/informant.jpeg" class="asset-img" onclick="ampliar(this)">
+            </div>
+            <p class="asset-desc">
+                Robot explorador que recolecta información del terreno destruido.
+            </p>
+        </div>
+
+    </div>
+
+    <h2>Entorno</h2>
+
+    <div class="assets-grid">
+
+        <div class="asset-item">
+            <div class="asset-box">
+                <img src="imagenes/base1.png" class="asset-img" onclick="ampliar(this)">
+            </div>
+            <p class="asset-desc"></p>
+        </div>
+
+        <div class="asset-item">
+            <div class="asset-box">
+                <img src="imagenes/base2.png" class="asset-img">
+            </div>
+            <p class="asset-desc"></p>
+        </div>
+
+        <div class="asset-item">
+            <div class="asset-box">
+                <img src="imagenes/base3.jpeg" class="asset-img" onclick="ampliar(this)">
+            </div>
+            <p class="asset-desc"></p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>Cyber Tales Wiki © 2026</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
